@@ -1,0 +1,22 @@
+{
+    "name": "user/lab9",
+    "autoload": {
+        "psr-4": {
+            "lab9\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "lab9\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "nfhfuhe",
+            "email": "vova28072007@mail.ru"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "11"
+    }
+}
